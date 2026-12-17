@@ -1,0 +1,6 @@
+{
+  "name": "verazi-bo-tri-den",
+  "version": "1.0.0",
+  "description": "Dùng khi làm bản bố trí đèn (mặt bằng chiếu sáng, DXF/PDF, bóc tách số lượng cho CRM) cho khách VERAZI theo quy chuẩn chiếu sáng đã duyệt.",
+  "author": { "name": "VERAZI" }
+}

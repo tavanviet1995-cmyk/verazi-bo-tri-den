@@ -1,0 +1,13 @@
+{
+  "name": "verazi",
+  "owner": { "name": "VERAZI" },
+  "metadata": { "description": "Plugin Claude nội bộ của VERAZI" },
+  "plugins": [
+    {
+      "name": "verazi-bo-tri-den",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Bố trí đèn (mặt bằng chiếu sáng, DXF/PDF, bóc tách số lượng cho CRM) theo quy chuẩn chiếu sáng VERAZI."
+    }
+  ]
+}
